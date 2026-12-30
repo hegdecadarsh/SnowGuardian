@@ -1,0 +1,45 @@
+# ============================================================
+# SnowGuardian — Python Dependencies
+# Python 3.11+ required
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# ── Web Framework ─────────────────────────────────────────────
+streamlit==1.32.0                  # UI framework
+
+# ── Snowflake ─────────────────────────────────────────────────
+snowflake-connector-python==3.10.0 # Core Snowflake connector
+snowflake-connector-python[pandas] # Pandas integration (cursor.fetch_pandas_all())
+
+# ── Data Processing ───────────────────────────────────────────
+pandas==2.2.2                      # DataFrame operations throughout scorer + queries
+numpy==1.26.4                      # Numerical ops (pandas dependency, pinned for stability)
+
+# ── Visualisation ─────────────────────────────────────────────
+plotly==5.20.0                     # All charts in components/charts.py
+
+# ── PDF Generation ────────────────────────────────────────────
+reportlab==4.2.0                   # PDF report generator in services/pdf.py
+
+# ── Email Delivery ────────────────────────────────────────────
+resend==0.7.0                      # Transactional email (PDF report delivery)
+                                   # Alternative: postmarker==1.3 (Postmark)
+
+# ── Environment & Config ──────────────────────────────────────
+python-dotenv==1.0.1               # Loads .env in local dev
+pydantic-settings==2.2.1           # Type-safe settings class in core/config.py
+pydantic==2.6.4                    # Data validation (pydantic-settings dependency)
+
+# ── HTTP Client ───────────────────────────────────────────────
+httpx==0.27.0                      # Async HTTP for Snowflake OAuth token exchange
+
+# ── Security ──────────────────────────────────────────────────
+cryptography==42.0.5               # Fernet encryption for stored credentials
+
+# ── Testing ───────────────────────────────────────────────────
+pytest==8.2.0                      # Test runner
+pytest-asyncio==0.23.6             # Async test support
+pytest-mock==3.14.0                # Mock Snowflake connector in tests
+
+# ── Dev / Linting (not needed in production) ──────────────────
+ruff==0.4.1                        # Fast linter + formatter (replaces flake8 + black)
