@@ -1,5 +1,7 @@
 # SnowGuardian
 
+SnowGuardian is an open-source, AI-assisted Streamlit dashboard for Snowflake observability and optimization. It audits cost, storage waste, and governance, then presents a health score, findings, estimated savings, recommendations, and a downloadable PDF report.
+
 SnowGuardian is a Streamlit dashboard for auditing Snowflake cost, storage waste, and governance. It runs eight read-only audit queries and presents an overall health score, findings, estimated savings, recommendations, and a downloadable PDF report.
 
 ## Features
